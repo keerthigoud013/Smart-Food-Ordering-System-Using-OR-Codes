@@ -59,7 +59,5 @@ Gunde Keerthi
 
 MCA Student passionate about Java, SQL, and Software Development.
 
-GitHub: github.com/keerthigoud013
-
-LinkedIn: https://www.linkedin.com/in/gunde-keerthi
+## LinkedIn: https://www.linkedin.com/in/gunde-keerthi
 -1a0758310
